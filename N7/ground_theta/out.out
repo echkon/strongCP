@@ -1,0 +1,7 @@
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+--- 1 ---
+model 1
+--- 2 ---
+model 2
+--- 3 ---
+model 3
